@@ -263,107 +263,30 @@ const IMAGENS = {
   252: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9BViAiQM9wX83ionnVO41aRAqwmpjkrfL4pk_XNBlTw&s=10",
   253: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9BViAiQM9wX83ionnVO41aRAqwmpjkrfL4pk_XNBlTw&s=10",
   254: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9BViAiQM9wX83ionnVO41aRAqwmpjkrfL4pk_XNBlTw&s=10",
+  254:"https://asx.com.br/assets/catalogo/fd6e5db7a97323716a82.webp",
+  255:"",
+  256:"",
+  257:"",
+  258:"",
+  259:"",
+  260:"",
+  261:"",
+  262:"",
+  263:"",
+  264:"",
+  265:"",
+  266:"",
+  267:"",
+  268:"",
+  269:"",
+  270:"",
+  271:"",
+  272:"",
+  273:"",
+  274:"",
+  275:"",
+  276:"",
 };
-// 1 - Toalha em Microfibra 40x60 Amarela SGT
-// 2 - Espuma Aplicadora de Cera 100mm Amarela
-// 3 - High Shine Lava Auto com Cera Cadillac
-// 4 - Demolidor Cadillac 500 ml
-// 5 - Dissolve Desengraxante Multiuso Cadillac
-// 6 - Kit 4 Panos em Microfibra 35x35
-// 7 - Pincel 14 Interno SGT
-// 8 - Nevasca Cadillac 500 ml
-// 9 - Luva Microfibra com Tentáculos Dupla Face
-// 10 - Espuma Aplicadora de Cera 100mm Preta
-// 11 - Multilimpador Ácido Pronto Uso 500ml
-// 12 - Sanitizante Finalizador 1,5L
-// 13 - Barra de Descontaminação Claybar 50 g
-// 14 - Limpa Couro Cadillac 500 ml
-// 15 - Demolidor Cadillac 1,5 L
-// 16 - Cadmix Pulverizador Dupla Ação Cadillac
-// 17 - Toalha de Secagem Twist 60x90
-// 18 - Hidracouro 500ml
-// 19 - Limpa Vidro 500ml Shark Glass
-// 20 - Descontaminante Ferroso 500ml Iron
-// 21 - Limpador para Borrachas 500ml D-Ret
-// 22 - Escova para Limpeza de Corrente de Moto
-// 23 - Revitalizador para Pneus com Brilho Intenso
-// 24 - Blackout Revitalizador de Para-choques
-// 25 - Interior Detailer Autoamerica 300ml
-// 26 - Removedor de Chuva Ácida 500ml Autoamerica
-// 27 - Snow Pump 3 em 1
-// 28 - Boina Hex Espuma 5'' Roto Orbital Amarela
-// 29 - Boina de Lã Corte Leve Listras Amarelas
-// 30 - Little Trees Vanilla Aroma
-// 31 - APC Interiores Cadillac 500 ml
-// 32 - Cleaner Wax Creme Cadillac 500 ml
-// 33 - Microfibra 40x40 Lisa Azul 300 GSM
-// 34 - Kit Econômico Risco Zero Polimento
-// 35 - High Shine 3L Lava Auto com Cera
-// 36 - Toalha Twist Veneto 600GSM 60x90 Vermelha
-// 37 - Brilha Pneus 500ml Autoamerica
-// 38 - Atomic Paste Cadillac 100g com Aplicador
-// 39 - Toalha em Microfibra Sem Costura SGT
-// 40 - Aplicador de Pneu Pretinho
-// 41 - V-Mol 5L
-// 42 - Condicionador de Plásticos 500ml Tryon
-// 43 - Carnaúba Express Ultra 1,5L
-// 44 - Escova de Limpeza para Estofados Média
-// 45 - Aplicador em Microfibra Vermelho
-// 46 - Cera Híbrida Líquida 500ml Dwax
-// 47 - Removedor de Chuva Ácida 500ml LadyBug
-// 48 - Toalha de Microfibra DB Towel 500 GSM
-// 49 - Shiny Revitalizador de Pneus Vonix - 500ML
-// 50 - A-Mol Limpeza Automotiva 5L
-// 51 - Extreme Limpeza Automotiva 500ml
-// 52 - Pre Wash Limpeza Automotiva 1,5L Autoamerica
-// 53 - Super Polidor Autoamerica 1kg
-// 54 - Auto Corte Autoamerica 1kg
-// 55 - Sanitizante Frutal 1,5L
-// 56 - SGT Canhão de Espuma Snow Foam Diamante
-// 57 - Boina Hex Espuma 5'' para Roto Orbital
-// 58 - Boina de Lã Corte Pesado Listras Verdes
-// 59 - Areon American Dream
-// 60 - V-Lub 500ml Vonixx
-// 61 - Demolidor Cadillac 5L
-// 62 - Nevasca Cadillac 1,5 L
-// 63 - Cleaner Wax Spray Cadillac 500 ml
-// 64 - Cleaner Wax Pasta Cadillac 150g com Aplicador
-// 65 - SGT9905 Pistola Lavadora de Alta Pressão
-// 66 - Blend Cleaner Black Wax 500ml
-// 67 - Microfibra 40x40 Lisa Cinza 300 GSM
-// 68 - Microfibra 40x40 Vermelha 500GSM
-// 69 - Air Truck Nitro Aromatizante UN
-// 70 - Escova para Furo de Rodas
-// 71 - Degreaser 1,5L
-// 72 - Dilúvio Express 500ml
-// 73 - Gran Finale Creme 500ml
-// 74 - Splash Cristalizador de Vidros
-// 75 - Tratamento de Couro Cadillac
-// 76 - Leather Conditioner 300ml
-// 77 - Autoamerica Flanela Microfibra 40x60
-// 78 - Multicar Cadillac 1L
-// 79 - Descole Cadillac Removedor de Cola e Piche
-// 80 - Silver Max 5L
-// 81 - Degreaser 5L
-// 82 - Acidus Pro 5L
-// 83 - Delet 5L
-// 84 - Power Big 5L
-// 85 - Snow Many 5L
-// 86 - Multicar 5L
-// 87 - D-Ret 5L
-// 88 - All Clean 5L
-// 89 - ExtratCar Cadillac 1L
-// 90 - Limpa Estofados Vintex 5L
-// 91 - Limpa Vidros Vintex 5L
-// 92 - Lava Autos Vintex 5L
-// 93 - V-Floc Vonixx 5L
-// 94 - Limpa Motores Cadillac 5L
-// 95 - Revelax Vonixx 500Ml
-// 96 - Smooth Leather Couro Dub 500Ml
-// 97 - Green APC AutoAmerica 500Ml
-// 98 - HigiCouro Vonixx 500Ml
-// 99 - Soft Oxxy Dub Couro 500ML
-// 100 - Leather Cleaner AutoAmerica 500ML
 
 const PRODUTOS = [
 ["Toalha em Microfibra 40x60 Amarela SGT",13.90],["Espuma Aplicadora de Cera 100mm Amarela",9.90],
@@ -565,6 +488,18 @@ const PRODUTOS = [
                                                           ["PALHETA TRASEIRA 13", 12.50],
                                                           ["PALHETA TRASEIRA 14", 12.50],
                                                           ["PALHETA TRASEIRA 15", 12.50],
-                                                          ["PALHETA TRASEIRA 16", 12.50]
+                                                          ["PALHETA TRASEIRA 16", 12.50],
+                            ["Super Led ASX H1",138.00],["Super Led ASX H3",138.00],
+                            ["Super Led ASX H4",138.00],["Super Led ASX HB3/HB4",138.00],
+                            ["Super Led ASX H7",138.00],["Super Led ASX H11",138.00],
+                            ["Super Led ASX H16",138.00],["Super Led ASX H27",138.00],
+                            ["Ultra Led ASX H1",210.00],["Ultra Led ASX H3",210.00],
+                            ["Ultra Led ASX H4",210.00],["Ultra Led ASX HB3/HB4",210.00],
+                            ["Ultra Led ASX H7",210.00],["Ultra Led ASX H11",210.00],
+                            ["Ultra Led ASX H16",210.00],["Ultra Led ASX H27",210.00],
+                            ["Led Cob Slim ASX H1",79.00],["Led Cob Slim ASX H3",79.00],
+                            ["Led Cob Slim ASX H4",79.00],["Led Cob Slim ASX HB3/HB4",79.00],
+                            ["Led Cob Slim ASX H7",79.00],["Led Cob Slim ASX H11",79.00],
+                            ["Led Cob Slim ASX H27",79.00],
 
 ];
