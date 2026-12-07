@@ -92,7 +92,7 @@ const IMAGENS = {
   81: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPblKjoimG5peNEFL1H1jm1PaglJUl1UGkycULMomeMw&s=10",
   82: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToZlJIApBQ3jUP4yIQuJD7XpywCo52yN2Ibprr0GavLg&s=10",
   83: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTluP2zkiKRJan6W_k8z8lwMAZO_mKBDDMQHJinlE7dHg&s=10",  
-  84: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlBXcK4ryQapZvS9END9DM5TnfPEWnPDzE2v2kMPNZuA&s=10",
+  84: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGaJwhTZWG7L59CYQNf9xiNRdfh30So2gcMAoyLtZ58A&s=10",
   85: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGaJwhTZWG7L59CYQNf9xiNRdfh30So2gcMAoyLtZ58A&s=10",
   86: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQLxc2K-TEsiDxeaGvUp9d_EkPxKnqlxLeqtjESEb5mA&s=10",
   87: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg3PUi7NHHYXbazC3TTFt10VTv1Zxvn_cXouudY0kjRA&s",
