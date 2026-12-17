@@ -313,7 +313,18 @@ const IMAGENS = {
   301:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRl8gpOmzlOIsp10C_nY7-CO5s4FRc76sl6VDMDK0oxBg&s=10",
   302:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzjhVJYfoQzAc6l0OzCi1nZp847l9kr_v6tl4-f1Hb0w&s=10",
   303:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQly1cILF4Adu4wS6GIC1NNsvS0-VJZZM7J9VH1bwFJPA&s=10",
-  304:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQly1cILF4Adu4wS6GIC1NNsvS0-VJZZM7J9VH1bwFJPA&s=10"
+  304:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQly1cILF4Adu4wS6GIC1NNsvS0-VJZZM7J9VH1bwFJPA&s=10",
+  305:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuLEwISv4ZKqvrux5AH_1lTQ0vZYqXcd-sCorHp6ddoQ&s=10",
+  306:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpehHcUQFYod_aoflbhax6OkrYYHR6aycgNo4BbDHqow&s=10",
+  307:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDIhRwxEvYGWt3DsLmC5piW6NsdgGLgFQkaI_gS__yMQ&s=10",
+  308:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPdvhUrTX6EGH3R9JVE6VqEP7I_C-nR3F-qtMtXEfZBA&s=10",
+  309:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuZRorm1tUQdTqTEeMKVp29kRT_qf8IrcRBVaEfBkgqA&s=10",
+  310:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiJJIMJYiJwlVUN3rvtCGpdmHkdOEEA_V9kofCu_5yFA&s=10",
+  311:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqFoB8VLedHcXBG3_nNpQ4UYNd3CDcI5McEHohQdFsxg&s=10",
+  312:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAVZVt2mGytvsPp_eSkkwFsRJ_xHo5fg0ydlXIcHhQgQ&s",
+  313:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzyHmMfCvswNe5jBO7a6dWzNpM_w3ibIYdNzSGqs8EQA&s=10",
+  314:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8erIFPA2jPsUwjugJ6U33_bDzfAI2I-8SkGhuymh4gg&s",
+  315:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSci0AVQt2QSJdQuai3iBNqjJuFJQ81eYmcZxqcr8VvyA&s=10"
 };
 
 const PRODUTOS = [
@@ -553,5 +564,16 @@ const PRODUTOS = [
                                                             ["Vonixx V-Floc 500ml", 33.90],
                                                             ["Vonixx V-Mol 1,5L", 49.90],
                                                             ["V-Mol 500ml", 24.90],
+                                                              [305, "Vintex Alumax 1,5L", 38.50],
+                                                              [306, "Vintex Alumax 5L", 71.90],
+                                                              [307, "Vonixx Blend Spray 500ml", 59.90],
+                                                              [308, "Vonixx Blend Spray Black 500ml", 59.90],
+                                                              [309, "Carnaúba Plus 3L", 129.90],
+                                                              [310, "Carnauba Tok Final 500ml", 39.90],
+                                                              [311, "Vintex Darker 500ml", 39.90],
+                                                              [312, "Vonixx Focus 240ml", 49.90],
+                                                              [313, "Vonixx Glazy 500ml", 38.50],
+                                                              [314, "Glazy Anti-Fog 500ml Vonixx", 47.00],
+                                                              [315, "Vonixx Impact 1,5L", 43.90],
 
 ];
