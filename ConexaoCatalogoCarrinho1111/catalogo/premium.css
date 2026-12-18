@@ -148,3 +148,16 @@ body{background:#eef2f8}
   .preco{font-size:17px}
   .btn-add{padding:12px 6px;font-size:12px}
 }
+  /*Fotos desenquadradas */
+  @media(max-width:700px){
+  .foto{position:relative;padding:0}
+  .foto img{
+    position:absolute;
+    inset:8px;
+    width:calc(100% - 16px);
+    height:calc(100% - 16px);
+    object-fit:contain;
+    object-position:center;
+  }
+  .foto img.vazia{inset:0;margin:auto;width:45%;height:45%}
+}
