@@ -59,3 +59,31 @@ body{background:#eef2f8}
 .pm-specs b{display:block;font-size:9px;letter-spacing:1.5px;color:#5fa2ff}
 .pm-info .preco{color:#fff;font-size:30px;margin:16px 0}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}[data-rv],.card{opacity:1;transform:none}}
+.bandeiras{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.bandeiras a{
+  display:block;
+  line-height:0;
+  border-radius:4px;
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,.25);
+  transition:transform .2s, border-color .2s;
+}
+.bandeiras a:hover{
+  transform:translateY(-2px);
+  border-color:#2f6bff;
+}
+.bandeiras{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.bandeiras a{display:block;line-height:0;border-radius:4px;overflow:hidden;border:1px solid rgba(255,255,255,.25);transition:transform .2s,border-color .2s}
+.bandeiras a:hover{transform:translateY(-2px);border-color:#2f6bff}
+
+@media(max-width:700px){
+  .bandeiras{gap:6px}
+  .bandeiras svg{width:24px;height:17px}
+}
+@media(max-width:380px){
+  .bandeiras{display:none}
+}
